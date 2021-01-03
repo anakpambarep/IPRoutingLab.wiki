@@ -88,6 +88,6 @@ There are 3 routers in this AS100: R1, R2, and BR01. There are also several netw
 - `2 10.10.0.6 0.027 ms 0.029 ms 0.027 ms`
 - `3 10.10.2.2 0.028 ms 0.029 ms 0.031 ms`
 
-![](https://github.com/anakpambarep/IPRoutingLab/blob/main/test%20C1%20ping%20to%20C2.PNG)
+![](C1 ping C2.PNG)
 
 ***
