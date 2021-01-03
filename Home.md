@@ -84,9 +84,9 @@ There are 3 routers in this AS100: R1, R2, and BR01. There are also several netw
 - `docker exec -it C1 traceroute -n C2`
 > Remember, docker network using bridge mode network always set the default gateway on each connected container, don't forget to reset the default gateway on each client and each router. You can refer to example command in [route_clean.sh](https://github.com/anakpambarep/IPRoutingLab/blob/main/route_clean.sh) or [route_clean.ps1](https://github.com/anakpambarep/IPRoutingLab/blob/main/route_clean.ps1). Upon successful configuration, your traceroute may result like below
 - `traceroute to C2 (10.10.2.2), 30 hops max, 46 byte packets`
-- `1 10.10.1.254 0.030 ms 0.027 ms 0.029 ms`
-- `2 10.10.0.6 0.027 ms 0.029 ms 0.027 ms`
-- `3 10.10.2.2 0.028 ms 0.029 ms 0.031 ms`
+- `1 10.10.1.254 0.005 ms 0.003 ms 0.003 ms`
+- `2 10.10.0.6 0.003 ms 0.004 ms 0.003 ms`
+- `3 10.10.2.2 0.004 ms 0.004 ms 0.003 ms`
 
 ![](https://github.com/anakpambarep/IPRoutingLab/blob/main/C1%20ping%20C2.PNG)
 
